@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin: 100px;
+}
+
+.header__txt {
+    white-space: nowrap;
+    margin:10px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+    margin-left: auto;
+}
+
+.header__img {
+    margin: 5px;
+}
+
+.header__img img {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 100px;
+    background-color: #302b2b;
+}
+.banner__txt {
+    flex: 1;
+    margin-right: 50px;
+    font-size: 18px;
+    color: #fff;
+}
+.banner__title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.banner__img {
+    flex: 1;
+    background-image: url('./Assets/banner.webp');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+}
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #2aae18;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
