@@ -1,38 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Compra memoria RAM a precios auténticamente bajos.">
+    <title>RAAM | Memoria RAM a buen precio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <span class="header__txt">INICIO</span>
-        <span class="header__txt">CATALOGO</span>
-        <span class="header__txt">OFERTAS</span>
-        <span class="header__txt">CONTACTO</span>
-        <nav>
-            <figure class="header__img"><img src="./Assets/icon_search.webp" alt="Search icon"></figure>
-            <figure class="header__img"><img src="./Assets/icon _user.webp" alt="User icon"></figure>
-            <figure class="header__img"><img src="./Assets/icon_cart.webp" alt="Cart icon"></figure>
+    <header class="header">
+        <nav class="header__links" aria-label="Navegación principal">
+            <a class="header__link header__link--active" href="#inicio">Inicio</a>
+            <a class="header__link" href="#productos">Catálogo</a>
+            <a class="header__link" href="#ofertas">Ofertas</a>
+            <a class="header__link" href="#contacto">Contacto</a>
+        </nav>
+        <nav class="header__nav" aria-label="Accesos rápidos">
+            <a class="header__icon-link" href="#productos" aria-label="Buscar productos">
+                <img class="header__image" src="./Assets/icon_search.webp" alt="">
+            </a>
+            <a class="header__icon-link" href="#cuenta" aria-label="Mi cuenta">
+                <img class="header__image" src="./Assets/icon _user.webp" alt="">
+            </a>
+            <a class="header__icon-link" href="#carrito" aria-label="Carrito de compra">
+                <img class="header__image" src="./Assets/icon_cart.webp" alt="">
+            </a>
         </nav>
     </header>
-    <main>
-        <section class="banner">
-            <div class="banner__txt">
-                <p>RAAM</p>
-                <span class="banner__title">Compra RAM a precios auténticamente bajos</span>
-                <a href="" class="button">Explorar ahora</a>
+
+    <main class="main">
+        <section class="banner" id="inicio" aria-labelledby="banner-title">
+            <div class="banner__content">
+                <p class="banner__brand">RAAM</p>
+                <h1 class="banner__title" id="banner-title">Compra RAM a precios auténticamente bajos</h1>
+                <a href="#productos" class="button banner__button">Explorar ahora</a>
             </div>
-            <div class="banner__img">
-                <figure><img src="./Assets/banner.webp" alt="Banner image"></figure>
+            <div class="banner__image" role="img" aria-label="Módulos de memoria RAM"></div>
+        </section>
+
+        <section class="benefits" aria-label="Ventajas de comprar en RAAM">
+            <div class="benefits__item">
+                <img src="./Assets/image 8_13_11zon.webp" alt="" class="benefits__icon">
+                <p>Mira<br>anuncios</p>
+            </div>
+            <div class="benefits__item">
+                <img src="./Assets/image 9_14_11zon.webp" alt="" class="benefits__icon">
+                <p>Realiza<br>pruebas</p>
+            </div>
+            <div class="benefits__item">
+                <img src="./Assets/image 10_15_11zon.webp" alt="" class="benefits__icon">
+                <p>Obtén<br>créditos</p>
+            </div>
+            <div class="benefits__item">
+                <img src="./Assets/image 11_16_11zon.webp" alt="" class="benefits__icon">
+                <p>Compra<br>RAM</p>
             </div>
         </section>
-        <section></section>
-        <section></section>
-        <section></section>
-        <section></section>
+
+        <section class="products" id="productos" aria-labelledby="products-title">
+            <h2 class="section-title" id="products-title">Productos destacados</h2>
+            <div class="products__grid">
+                <article class="product-card" id="ofertas">
+                    <img class="product-card__image" src="./Assets/BGR1/image-removebg-preview (4) 1.webp" alt="Memoria Forgeon Cyclone PRO DDR5">
+                    <h3 class="product-card__name">Forgeon Cyclone PRO DDR5</h3>
+                    <p class="product-card__price">569,99€</p>
+                    <button class="button product-card__button" type="button">Añadir al carrito</button>
+                </article>
+                <article class="product-card">
+                    <img class="product-card__image" src="./Assets/BGR1/image-removebg-preview (2) 1.webp" alt="Memoria Forgeon Cyclone Plus V2 DDR4">
+                    <h3 class="product-card__name">Forgeon Cyclone Plus V2 DDR4</h3>
+                    <p class="product-card__price">279,89€</p>
+                    <button class="button product-card__button" type="button">Añadir al carrito</button>
+                </article>
+                <article class="product-card">
+                    <img class="product-card__image" src="./Assets/BGR1/image-removebg-preview (1) 1.webp" alt="Memoria Corsair Vengeance DDR5">
+                    <h3 class="product-card__name">Corsair Vengeance DDR5</h3>
+                    <p class="product-card__price">561,99€</p>
+                    <button class="button product-card__button" type="button">Añadir al carrito</button>
+                </article>
+                <article class="product-card">
+                    <img class="product-card__image" src="./Assets/BGR1/image-removebg-preview 1.webp" alt="Memoria T-Force Delta DDR5">
+                    <h3 class="product-card__name">T-Force Delta DDR5</h3>
+                    <p class="product-card__price">829,95€</p>
+                    <button class="button product-card__button" type="button">Añadir al carrito</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact" id="contacto" aria-labelledby="contact-title">
+            <div class="contact__copy">
+                <h2 id="contact-title">Contacto</h2>
+                <p>¿Tienes alguna pregunta?<br>Ponte en contacto con nosotros.</p>
+            </div>
+            <form class="contact__form">
+                <label class="visually-hidden" for="contact-name">Nombre</label>
+                <input id="contact-name" name="name" type="text" placeholder="Nombre">
+                <label class="visually-hidden" for="contact-email">Correo electrónico</label>
+                <input id="contact-email" name="email" type="email" placeholder="Correo electrónico">
+                <button class="button contact__button" type="button">Enviar</button>
+            </form>
+        </section>
     </main>
-</body> 
+
+    <footer class="footer">
+        <div class="footer__brand">
+            <img class="footer__logo" src="./Assets/chrome-capture-2026-12-09 (1).png" alt="RAAM — Advertised RAM">
+            <div class="footer__socials" aria-label="Redes sociales">
+                <a href="#instagram" aria-label="Instagram"><img class="footer__social-icon footer__social-icon--instagram" src="./Assets/BGR1/Frame.webp" alt=""></a>
+                <a href="#tiktok" aria-label="TikTok"><img class="footer__social-icon footer__social-icon--tiktok" src="./Assets/BGR1/Vector.webp" alt=""></a>
+                <a href="#facebook" aria-label="Facebook"><img class="footer__social-icon footer__social-icon--facebook" src="./Assets/BGR1/Vector-1.webp" alt=""></a>
+                <a href="#twitter" aria-label="Twitter"><img class="footer__social-icon footer__social-icon--twitter" src="./Assets/BGR1/Vector-2.webp" alt=""></a>
+            </div>
+        </div>
+        <nav class="footer__links" aria-label="Enlaces rápidos">
+            <h2>Enlaces rápidos</h2>
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Catálogo</a>
+            <a href="#ofertas">Ofertas</a>
+            <a href="#contacto">Soporte técnico</a>
+            <a href="#sobre-nosotros">Sobre nosotros</a>
+        </nav>
+        <div class="footer__newsletter">
+            <h2>Mantente informado</h2>
+            <p>Suscríbete para recibir ofertas y novedades</p>
+            <form class="newsletter">
+                <label class="visually-hidden" for="newsletter-email">Tu correo electrónico</label>
+                <input id="newsletter-email" name="email" type="email" placeholder="Tu correo electrónico">
+                <button class="button" type="button">Suscribirse</button>
+            </form>
+        </div>
+    </footer>
+</body>
 </html>
