@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de memorias RAM de RAAM.">
+    <title>Catálogo | RAAM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="catalog.css">
+    <link rel="icon" href="Assets/Logo-RAAM.png" type="image/png">
+</head>
+<body>
+    <header class="header">
+        <nav class="header__links" aria-label="Navegación principal">
+            <a class="header__link" href="index.html">Inicio</a>
+            <a class="header__link header__link--active" href="catalog.html" aria-current="page">Catálogo</a>
+            <a class="header__link" href="index.html#ofertas">Ofertas</a>
+            <a class="header__link" href="index.html#contacto">Contacto</a>
+        </nav>
+        <nav class="header__nav" aria-label="Accesos rápidos">
+            <a class="header__icon-link" href="#catalog-filters" aria-label="Ver filtros">
+                <img class="header__image" src="./Assets/icon_search.webp" alt="">
+            </a>
+            <a class="header__icon-link" href="#cuenta" aria-label="Mi cuenta">
+                <img class="header__image" src="./Assets/icon _user.webp" alt="">
+            </a>
+            <a class="header__icon-link header__cart" href="#carrito" aria-label="Carrito de compra">
+                <img class="header__image" src="./Assets/icon_cart.webp" alt="">
+                <span class="header__cart-count" aria-live="polite">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="banner catalog-hero" aria-labelledby="catalog-title">
+            <div class="banner__content">
+                <p class="banner__brand">RAAM</p>
+                <h1 class="banner__title" id="catalog-title">Catálogo de productos</h1>
+                <p class="catalog-hero__description">Descubre nuestra selección de RAM.</p>
+            </div>
+            <div class="banner__image" role="img" aria-label="Módulos de memoria RAM"></div>
+        </section>
+
+        <section class="products catalog" id="catalog-filters" aria-label="Catálogo de memorias RAM">
+            <div class="catalog__toolbar">
+                <label class="catalog__sort">
+                    <span>Ordenar por:</span>
+                    <select id="sort-products" aria-label="Ordenar productos">
+                        <option value="category">Categoría</option>
+                        <option value="price-low">Precio ascendente</option>
+                        <option value="price-high">Precio descendente</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="catalog__layout">
+                <aside class="catalog__sidebar" aria-label="Filtros de productos">
+                    <div class="filter-group">
+                        <h2>Categorías</h2>
+                        <label><input type="radio" name="type" value="all" checked> Todas</label>
+                        <label><input type="radio" name="type" value="ddr5"> DDR5</label>
+                        <label><input type="radio" name="type" value="ddr4"> DDR4</label>
+                        <label><input type="radio" name="type" value="ddr3"> DDR3</label>
+                    </div>
+                    <div class="filter-group">
+                        <h2>Marca</h2>
+                        <label><input type="radio" name="brand" value="all" checked> Todas</label>
+                        <label><input type="radio" name="brand" value="corsair"> Corsair</label>
+                        <label><input type="radio" name="brand" value="teamgroup"> TeamGroup</label>
+                        <label><input type="radio" name="brand" value="forgeon"> Forgeon</label>
+                        <label><input type="radio" name="brand" value="kingston"> Kingston Fury</label>
+                        <label><input type="radio" name="brand" value="gskill"> G. Skill</label>
+                    </div>
+                    <div class="filter-group filter-group--price">
+                        <h2>Precio</h2>
+                        <div class="filter-price">
+                            <label><span class="visually-hidden">Precio mínimo</span><input type="number" name="price-min" min="0" step="1" inputmode="decimal" placeholder="0"></label>
+                            <span aria-hidden="true">-</span>
+                            <label><span class="visually-hidden">Precio máximo</span><input type="number" name="price-max" min="0" step="1" inputmode="decimal" placeholder="1.000"></label>
+                            <span>€</span>
+                        </div>
+                    </div>
+                </aside>
+
+                <div class="catalog__content">
+                    <div class="products__grid catalog__grid">
+                        <article class="product-card catalog-card" data-type="ddr5" data-brand="forgeon" data-capacity="32" data-price="569.99">
+                            <img class="product-card__image" src="./Assets/BGR1/image-removebg-preview (4) 1.webp" alt="Memoria Forgeon Cyclone PRO">
+                            <h2 class="product-card__name">Forgeon Cyclone PRO DDR5 32GB</h2>
+                            <p class="product-card__price">569,99€</p>
+                            <button class="button product-card__button catalog-card__button" type="button">Añadir al carrito</button>
+                        </article>
+                        <article class="product-card catalog-card" data-type="ddr4" data-brand="forgeon" data-capacity="32" data-price="279.89">
+                            <img class="product-card__image" src="./Assets/BGR1/image-removebg-preview (2) 1.webp" alt="Memoria Forgeon Cyclone Plus V2">
+                            <h2 class="product-card__name">Forgeon Cyclone Plus V2 DDR4 32GB</h2>
+                            <p class="product-card__price">279,89€</p>
+                            <button class="button product-card__button catalog-card__button" type="button">Añadir al carrito</button>
+                        </article>
+                        <article class="product-card catalog-card" data-type="ddr5" data-brand="corsair" data-capacity="32" data-price="561.99">
+                            <img class="product-card__image" src="./Assets/BGR1/image-removebg-preview (1) 1.webp" alt="Memoria Corsair Vengeance">
+                            <h2 class="product-card__name">Corsair Vengeance DDR5 32GB</h2>
+                            <p class="product-card__price">561,99€</p>
+                            <button class="button product-card__button catalog-card__button" type="button">Añadir al carrito</button>
+                        </article>
+                        <article class="product-card catalog-card" data-type="ddr5" data-brand="teamgroup" data-capacity="32" data-price="829.95">
+                            <img class="product-card__image" src="./Assets/BGR1/image-removebg-preview 1.webp" alt="Memoria T-Force Delta">
+                            <h2 class="product-card__name">T-Force Delta DDR5 32GB</h2>
+                            <p class="product-card__price">829,95€</p>
+                            <button class="button product-card__button catalog-card__button" type="button">Añadir al carrito</button>
+                        </article>
+                        <article class="product-card catalog-card" data-type="ddr4" data-brand="corsair" data-capacity="16" data-price="154.99">
+                            <img class="product-card__image" src="./Assets/image-removebg-preview (5) 1_21_11zon.webp" alt="Memoria Corsair Vengeance LPX">
+                            <h2 class="product-card__name">Corsair Vengeance LPX DDR4 16GB</h2>
+                            <p class="product-card__price">154,99€</p>
+                            <button class="button product-card__button catalog-card__button" type="button">Añadir al carrito</button>
+                        </article>
+                        <article class="product-card catalog-card" data-type="ddr5" data-brand="corsair" data-capacity="64" data-price="1429">
+                            <img class="product-card__image" src="./Assets/image-removebg-preview (6) 1_22_11zon.webp" alt="Memoria Corsair Vengeance">
+                            <h2 class="product-card__name">Corsair Vengeance DDR5 64GB</h2>
+                            <p class="product-card__price">1.429€</p>
+                            <button class="button product-card__button catalog-card__button" type="button">Añadir al carrito</button>
+                        </article>
+                        <article class="product-card catalog-card" data-type="ddr4" data-brand="teamgroup" data-capacity="32" data-price="292.74">
+                            <img class="product-card__image" src="./Assets/image 14_17_11zon.webp" alt="Memoria T-Force Vulcan">
+                            <h2 class="product-card__name">T-Force Vulcan DDR4 32GB</h2>
+                            <p class="product-card__price">292,74€</p>
+                            <button class="button product-card__button catalog-card__button" type="button">Añadir al carrito</button>
+                        </article>
+                        <article class="product-card catalog-card" data-type="ddr4" data-brand="gskill" data-capacity="8" data-price="70.99">
+                            <img class="product-card__image" src="./Assets/image-removebg-preview (8) 1_25_11zon.webp" alt="Memoria G.Skill Aegis">
+                            <h2 class="product-card__name">G.Skill Aegis DDR4 8GB</h2>
+                            <p class="product-card__price">70,99€</p>
+                            <button class="button product-card__button catalog-card__button" type="button">Añadir al carrito</button>
+                        </article>
+                    </div>
+                    <p class="catalog__empty" hidden>No se han encontrado productos.</p>
+                </div>
+            </div>
+            <nav class="catalog__pagination" aria-label="Paginación del catálogo">
+                <button type="button" aria-label="Página anterior" disabled>←</button>
+                <button type="button" aria-current="page">1</button>
+                <button type="button" disabled aria-label="Página 2 no disponible">2</button>
+                <button type="button" disabled aria-label="Página 3 no disponible">3</button>
+                <button type="button" aria-label="Página siguiente" disabled>→</button>
+            </nav>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__brand">
+            <img class="footer__logo" src="./Assets/chrome-capture-2026-12-09 (1).png" alt="RAAM — Advertised RAM">
+            <div class="footer__socials" aria-label="Redes sociales">
+                <a href="#instagram" aria-label="Instagram"><img class="footer__social-icon footer__social-icon--instagram" src="./Assets/BGR1/Frame.webp" alt=""></a>
+                <a href="#tiktok" aria-label="TikTok"><img class="footer__social-icon footer__social-icon--tiktok" src="./Assets/BGR1/Vector.webp" alt=""></a>
+                <a href="#facebook" aria-label="Facebook"><img class="footer__social-icon footer__social-icon--facebook" src="./Assets/BGR1/Vector-1.webp" alt=""></a>
+                <a href="#twitter" aria-label="Twitter"><img class="footer__social-icon footer__social-icon--twitter" src="./Assets/BGR1/Vector-2.webp" alt=""></a>
+            </div>
+        </div>
+        <nav class="footer__links" aria-label="Enlaces rápidos">
+            <h2>Enlaces rápidos</h2>
+            <a href="index.html">Inicio</a>
+            <a href="catalog.html">Catálogo</a>
+            <a href="index.html#ofertas">Ofertas</a>
+            <a href="index.html#contacto">Soporte técnico</a>
+            <a href="#sobre-nosotros">Sobre nosotros</a>
+        </nav>
+        <div class="footer__newsletter">
+            <h2>Mantente informado</h2>
+            <p>Suscríbete para recibir ofertas y novedades</p>
+            <form class="newsletter">
+                <label class="visually-hidden" for="newsletter-email">Tu correo electrónico</label>
+                <input id="newsletter-email" name="email" type="email" placeholder="Tu correo electrónico">
+                <button class="button" type="submit">Suscribirse</button>
+            </form>
+        </div>
+    </footer>
+    <script src="catalog.js"></script>
+</body>
+</html>
